@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>长波形总览</title>
+<link rel="icon" href="data:,">
+<style>
+  html, body { margin: 0; padding: 0; background: #070b14; color: #93a4cf;
+    font: 13px ui-monospace, SFMono-Regular, Menlo, monospace; overflow: hidden; }
+  #wave { display: block; width: 1920px; height: calc(100vh - 8px); }
+  #overlay { position: fixed; left: 0; right: 0; bottom: 0; height: 8px; background: #04060d; }
+  #hud { position: fixed; left: 10px; top: 6px; opacity: .75; pointer-events: none; text-shadow: 0 1px 2px #000; }
+  #readout { position: fixed; right: 10px; top: 6px; opacity: .75; pointer-events: none; text-align: right; text-shadow: 0 1px 2px #000; }
+  #status { position: fixed; left: 50%; top: 40%; transform: translate(-50%, -50%);
+    font-size: 15px; color: #cfe0ff; background: #0c1322; padding: 12px 20px; border: 1px solid #26365c; }
+</style>
+</head>
+<body>
+<canvas id="wave"></canvas>
+<div id="hud"></div>
+<div id="readout"></div>
+<div id="status">启动中…</div>
+<div id="overlay"></div>
+<script type="module" src="./app.mjs"></script>
+</body>
+</html>
